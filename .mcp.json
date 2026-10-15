@@ -3,7 +3,7 @@
     "GEMH": {
       "command": "node",
       "args": [
-        "/Users/theo.dev/Documents/_mcp/gemh-mcp-server/src/index.js"
+        "/Users/theo.dev/Documents/sole-proprietorship/gemh-mcp-server/src/index.js"
       ],
       "env": {
         "GEMH_API_KEY": "${GEMH_API_KEY}",
