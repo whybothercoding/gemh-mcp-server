@@ -13,3 +13,7 @@ dist/
 # Client-specific context; keep repository guidance trackable
 /.codex/
 /GEMINI.md
+
+# Local MCP client config (machine-specific paths)
+/.mcp.json
+/.agents/mcp_config.json
