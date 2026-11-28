@@ -58,14 +58,15 @@ environment and sends it in the `api_key` header. If you override
 
 ## Requirements
 
-- Node.js and npm
+- Node.js 22 or later, and npm
 - An approved ΓΕΜΗ Open Data API key
 - An MCP host that can launch a local stdio server
 
 ## Install and run
 
 ```bash
-# From the project directory
+git clone https://github.com/whybothercoding/gemh-mcp-server.git
+cd gemh-mcp-server
 npm install
 npm run build
 ```
@@ -139,7 +140,7 @@ npm run fetch:spec
 
 ## License
 
-The upstream ΓΕΜΗ API and data are published under [ODC-BY 1.0](https://opendata.businessportal.gr/license/).
-That license does not apply to this server’s source code. The package currently
-marks the code as `UNLICENSED`; this repository grants no license to use,
-modify, or redistribute the code.
+The server's source code is [MIT](LICENSE) licensed. That license does not cover
+the upstream ΓΕΜΗ API, its data, or the bundled API specification
+(`gemh-api-docs.json`); the API and data are published under
+[ODC-BY 1.0](https://opendata.businessportal.gr/license/).
